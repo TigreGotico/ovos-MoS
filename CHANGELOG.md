@@ -1,19 +1,16 @@
 # Changelog
 
-## [Unreleased](https://github.com/TigreGotico/ovos-MoS/tree/HEAD)
+## [0.0.6a1](https://github.com/TigreGotico/ovos-MoS/tree/0.0.6a1) (2026-12-04)
 
-[Full Changelog](https://github.com/TigreGotico/ovos-MoS/compare/a3045778962887936074ae81d7d4422f75bbe890...HEAD)
+[Full Changelog](https://github.com/TigreGotico/ovos-MoS/compare/a3045778962887936074ae81d7d4422f75bbe890...0.0.6a1)
 
 **Implemented enhancements:**
 
 - :tada: [\#1](https://github.com/TigreGotico/ovos-MoS/pull/1) ([JarbasAl](https://github.com/JarbasAl))
 
-**Closed issues:**
-
-- AbstractDuopolyMoS.\_\_init\_\_ reads self.founders before it is assigned \(AttributeError when workers is None\) [\#10](https://github.com/TigreGotico/ovos-MoS/issues/10)
-
 **Merged pull requests:**
 
+- fix\(ci\): build publish jobs from pyproject.toml, not setup.py [\#18](https://github.com/TigreGotico/ovos-MoS/pull/18) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 - fix\(ci\): write step outputs to GITHUB\_OUTPUT, set-output is deprecated [\#17](https://github.com/TigreGotico/ovos-MoS/pull/17) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 - fix\(deps\): raise the ovos-plugin-manager floor above the pkg\_resources import [\#16](https://github.com/TigreGotico/ovos-MoS/pull/16) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 - ci: the build test calls the shared workflow instead of pinning Python 3.8 [\#14](https://github.com/TigreGotico/ovos-MoS/pull/14) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
