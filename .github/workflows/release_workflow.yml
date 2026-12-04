@@ -51,11 +51,11 @@ jobs:
         run: |
           python -m pip install build wheel
       - name: version
-        run: echo "version=$(python setup.py --version)" >> $GITHUB_OUTPUT
+        run: echo "version=$(python -c 'exec(open("ovos_MoS/version.py").read()); print(__version__)')" >> $GITHUB_OUTPUT
         id: version
       - name: Build Distribution Packages
         run: |
-          python setup.py sdist bdist_wheel
+          python -m build
       - name: Publish to PyPI
         uses: pypa/gh-action-pypi-publish@master
         with:
@@ -77,10 +77,10 @@ jobs:
         with:
           python-version: '3.10'
 
-      - name: Get version from setup.py
+      - name: Get version from version.py
         id: get_version
         run: |
-          VERSION=$(python setup.py --version)
+          VERSION=$(python -c 'exec(open("ovos_MoS/version.py").read()); print(__version__)')
           echo "VERSION=$VERSION" >> $GITHUB_ENV
 
       - name: Create and push new branch
