@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.6a2](https://github.com/TigreGotico/ovos-MoS/tree/0.0.6a2) (2026-12-22)
+
+[Full Changelog](https://github.com/TigreGotico/ovos-MoS/compare/0.0.6a1...0.0.6a2)
+
+**Merged pull requests:**
+
+- chore\(ci\): drop the broken Dependabot config [\#13](https://github.com/TigreGotico/ovos-MoS/pull/13) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.0.6a1](https://github.com/TigreGotico/ovos-MoS/tree/0.0.6a1) (2026-12-04)
 
 [Full Changelog](https://github.com/TigreGotico/ovos-MoS/compare/a3045778962887936074ae81d7d4422f75bbe890...0.0.6a1)
